@@ -21,15 +21,15 @@ Criar uma aplicação em Java que tenha uma função recursiva que, recebendo um
 
 ### Dica para a resolução do exercício:
 #### Exemplo: Número 1234
-1234 / 10 = 123 com resto 4
-123 / 10 = 12 com resto 3
-12 / 10 = 1 com resto 2
-1 / 10 = 0 com resto 1
+- 1234 / 10 = 123 com resto 4
+- 123 / 10 = 12 com resto 3
+- 12 / 10 = 1 com resto 2
+- 1 / 10 = 0 com resto 1
 #### Exemplo: Número 8647
-8647 / 10 = 864 com resto 7
-864 / 10 = 86 com resto 4
-86 / 10 = 8 com resto 6
-8 / 10 = 0 com resto 8
+- 8647 / 10 = 864 com resto 7
+- 864 / 10 = 86 com resto 4
+- 86 / 10 = 8 com resto 6
+- 8 / 10 = 0 com resto 8
 
 ## Como Executar
 
